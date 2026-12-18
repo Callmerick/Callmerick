@@ -33,8 +33,6 @@ architectures across financial transaction datasets.
 
 Sole Author · Journal of Sustainability, Policy, and Practice · 2026
 
-[Publication](https://doi.org/10.71222/86s10m02)
-
 ### Model Monitoring
 
 **Comparing Concept-Drift Detection Strategies for Financial
